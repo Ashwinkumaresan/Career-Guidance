@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { GraduationCap, Menu, X } from "lucide-react"
 import { Link } from "react-router-dom"
+import { ChatbotMain } from "../Chatbot/ChatbotMain"
 
 export const Navbar = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -16,6 +17,8 @@ export const Navbar = () => {
     ]
 
     return (
+       <>
+       <ChatbotMain/>
         <nav className="navbar navbar-expand-lg navbar-light bg-light sticky-top border-bottom">
             <div className="container-fluid">
                 {/* Logo */}
@@ -70,5 +73,6 @@ export const Navbar = () => {
                 </div>
             </div>
         </nav>
+       </>
     )
 }

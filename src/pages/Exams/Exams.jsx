@@ -258,8 +258,8 @@ export const Exams = () => {
                 to your goals.
               </p>
               <div className="d-flex flex-column flex-sm-row gap-3 justify-content-center">
-                <button className="btn btn-primary-custom btn-lg px-4">Book Counseling Session</button>
-                <button className="btn btn-outline-success btn-lg px-4">Download Study Materials</button>
+                <button className="btn btn-primary btn-lg px-4 py-1">Book Counseling Session</button>
+                <button className="btn btn-outline-primary btn-lg px-4 py-1">Download Study Materials</button>
               </div>
             </div>
           </div>

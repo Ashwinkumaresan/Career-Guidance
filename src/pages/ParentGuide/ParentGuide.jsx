@@ -145,10 +145,10 @@ export const ParentGuide = () => {
                                 Join our parent community and get expert guidance for your child's academic journey.
                             </p>
                             <div className="d-flex flex-column flex-sm-row gap-3 justify-content-center">
-                                <a href="/counseling" className="btn btn-primary-green btn-lg px-4 text-decoration-none">
+                                <a href="/counseling" className="btn btn-primary btn-lg px-4 py-1 text-decoration-none">
                                     Book Family Counseling
                                 </a>
-                                <a href="/services" className="btn btn-outline-success btn-lg px-4 text-decoration-none">
+                                <a href="/services" className="btn btn-outline-primary btn-lg px-4 py-1 text-decoration-none">
                                     View Our Services
                                 </a>
                             </div>
